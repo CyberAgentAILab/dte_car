@@ -52,7 +52,7 @@ python simulation.py --n 5000 --discrete true
 Necessary R packages and their versions: R version 4.3.1,  `knitr_1.49` `RColorBrewer_1.1-3` `xgboost_1.7.5.1`    `ggplot2_3.5.1`      `dplyr_1.1.2`  `readr_2.1.4` `haven_2.5.3`
 
 ### Data preparation
-To replicate the reanalysis of the field experiment run by [Attanasio et al. (2015)](https://www.aeaweb.org/articles?id=10.1257/app.20130489), download the original dataset at [openICPSR](https://www.openicpsr.org/openicpsr/project/113597/version/V1/view).  
+To replicate the reanalysis of the field experiment run by [Attanasio et al. (2015)](https://www.aeaweb.org/articles?id=10.1257/app.20130489), download the original dataset at [openICPSR](https://www.openicpsr.org/openicpsr/project/113597/version/V2/view).  
 Save the whole folder in the same directory and run [data_preprocess.R](./data_preprocess.R) to prepare the dataset and save it to a CSV file called `microcredit.csv`.
 
 ### Data analysis

@@ -12,7 +12,7 @@ library(readr) # For writing CSV files
 # Replication data for: The Impacts of Microfinance: Evidence from Joint-Liability Lending in Mongolia
 # Authors: Orazio Attanasio; Britta Augsburg; Ralph De Haas; Emla Fitzsimons; Heike Harmgart
 # Download the data from the following URL:
-# https://www.openicpsr.org/openicpsr/project/113597/version/V1/view. 
+# https://www.openicpsr.org/openicpsr/project/113597/version/V2/view.
 # Set the working directory to the location where the data is stored
 # Load raw data
 income = read_dta("113597-V1/Analysis-files/data/Followup/Income.dta")
